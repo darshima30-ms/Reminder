@@ -1,0 +1,4 @@
+com\reminder\app\ReminderController.class
+com\reminder\app\ReminderAppApplication.class
+com\reminder\app\ReminderRepository.class
+com\reminder\app\Reminder.class
